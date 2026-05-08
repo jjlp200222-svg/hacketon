@@ -1,0 +1,67 @@
+const hospitales = [
+  {
+    id: 1,
+    name: "Hospital Central San Miguel",
+    tier: "Red Preferente",
+    distanceKm: 1.2,
+    rating: 4.7,
+    open24h: true,
+    address: "Av. Principal 1204, Guayaquil",
+    specialties: ["Cardiología", "Medicina General", "Emergencias", "Laboratorio"],
+    baseCost: {
+      Cardiología: 120,
+      "Medicina General": 55,
+      Emergencias: 180,
+      Neurología: 130,
+      Gastroenterología: 90,
+      Psicología: 70,
+    },
+  },
+  {
+    id: 2,
+    name: "Clínica del Corazón",
+    tier: "Red Premium",
+    distanceKm: 2.6,
+    rating: 4.9,
+    open24h: false,
+    address: "Cdla. Kennedy Norte, Guayaquil",
+    specialties: ["Cardiología", "Medicina General"],
+    baseCost: {
+      Cardiología: 150,
+      "Medicina General": 70,
+      Emergencias: 210,
+    },
+  },
+  {
+    id: 3,
+    name: "Centro Médico Norte",
+    tier: "Red Básica",
+    distanceKm: 3.4,
+    rating: 4.4,
+    open24h: true,
+    address: "Av. Francisco de Orellana, Guayaquil",
+    specialties: ["Medicina General", "Gastroenterología", "Psicología", "Emergencias"],
+    baseCost: {
+      "Medicina General": 45,
+      Gastroenterología: 80,
+      Psicología: 60,
+      Emergencias: 150,
+    },
+  },
+  {
+    id: 4,
+    name: "NeuroCare Especialidades",
+    tier: "Red Preferente",
+    distanceKm: 4.1,
+    rating: 4.8,
+    open24h: false,
+    address: "Urdesa Central, Guayaquil",
+    specialties: ["Neurología", "Medicina General"],
+    baseCost: {
+      Neurología: 135,
+      "Medicina General": 65,
+    },
+  },
+];
+
+module.exports = hospitales;
